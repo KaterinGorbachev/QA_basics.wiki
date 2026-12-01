@@ -2,7 +2,7 @@
 
 Use this checklist during backlog refinement and design review, before development starts.
 Record every unanswered question as an open question and a risk on the user story.
-Turn every answer into an acceptance criterion and, later, into a test case based on the [testing checklist](CHECKLIST-MOBILE-TESTING.md).
+
 
 ----
 
